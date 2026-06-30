@@ -623,7 +623,7 @@ function renderTable() {
     html += '<td>'+pb+'</td>';
     html += '<td>'+lastP+'</td>';
     html += '<td>'+resHtml+'</td>';
-    html += '<td style="white-space:nowrap"><button class="btn btn-outline btn-sm" onclick="viewRecord(''+r.id+'')" title="Detalii">&#128065;</button> <button class="btn btn-outline btn-sm" onclick="editRecord(''+r.id+'')" title="Editare">&#9998;</button> <button class="btn btn-danger" onclick="deleteRecord(''+r.id+'')" title="Stergere">&#128465;</button></td>';
+    html += '<td style="white-space:nowrap"><button class="btn btn-outline btn-sm" onclick="viewRecord(\''+r.id+'\')" title="Detalii">&#128065;</button> <button class="btn btn-outline btn-sm" onclick="editRecord(\''+r.id+'\')" title="Editare">&#9998;</button> <button class="btn btn-danger" onclick="deleteRecord(\''+r.id+'\')" title="Stergere">&#128465;</button></td>';
     html += '</tr>';
   }
   tbody.innerHTML = html;
